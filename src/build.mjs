@@ -33,7 +33,7 @@ const linkText = (s) => s.replace(LINK, '$1');            // image: no URLs
 const linkPlain = (s) => s.replace(LINK, '$1: $2');       // OG tags: Discord shows embed descriptions as plain text
 const md2html = (s) => segs(s).map((x) => (x.b ? `<b>${esc(x.t)}</b>` : esc(x.t))).join('')
   .replace(/\[([^\]]+)\]\(&lt;([^)]+?)&gt;\)/g, '<a href="$2">$1</a>');
-const tagline = C.meta.description[2];
+const tagline = C.meta.contribute;
 const ogDesc = C.meta.description.map(linkPlain).join('\n');
 
 // ---------- image (satori) ----------

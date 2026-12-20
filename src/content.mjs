@@ -5,11 +5,13 @@ export const meta = {
   title: 'Dell PowerEdge Model Decoder',
   repo: 'https://github.com/rebrch/discord-embed-poweredge',
   // Discord markdown; [text](<url>) links. Plain-text forms are derived for the embed tags and the image.
+  // Discord embed description (og:description), one entry per line
   description: [
     'PowerEdge generations worth buying, and what the suffixes mean.',
     'Anything before 13th Gen is e-waste or retrolab material.',
-    'This list is not complete, you can help by [expanding it](<https://github.com/rebrch/discord-embed-poweredge>)',
   ],
+  // Contribution line: under the title on the page, in the image and in discord.md (not in the embed description)
+  contribute: 'This list is not complete, you can help by [expanding it](<https://github.com/rebrch/discord-embed-poweredge>)',
 };
 
 // tier sets the colour (see CONTRIBUTING.md): good | pricey | expensive | new
